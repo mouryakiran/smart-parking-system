@@ -4,10 +4,10 @@ from langchain_groq import ChatGroq
 from langchain.agents import initialize_agent, Tool
 from langchain.memory import ConversationBufferMemory
 
-# 🔐 API KEY
+# API KEY
 # os.environ["GROQ_API_KEY"] = "your_groq_api_key_here"  # Replace with your actual key
 
-# 🤖 LLM (latest working model)
+#  LLM (latest working model)
 llm = ChatGroq(model="llama-3.1-8b-instant")
 
 # -------- TOOL 1: Parking Finder --------
@@ -61,10 +61,10 @@ cost_tool = Tool(
     description="Calculate parking cost based on number of hours (accepts values like '3 hours' or '2.5 hours')"
 )
 
-# 🧠 Memory
+#  Memory
 memory = ConversationBufferMemory(memory_key="chat_history")
 
-# 🚀 Agent
+#  Agent
 agent = initialize_agent(
     tools=[parking_tool, cost_tool],
     llm=llm,
@@ -73,7 +73,7 @@ agent = initialize_agent(
     verbose=False   # 🔥 cleaner output (no debug logs)
 )
 
-# 🔁 Run loop
+#  Run loop
 print("Smart Parking AI is ready! (type 'exit' to stop)\n")
 
 while True:
