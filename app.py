@@ -5,7 +5,7 @@ from langchain.agents import initialize_agent, Tool
 from langchain.memory import ConversationBufferMemory
 
 # API KEY
-# os.environ["GROQ_API_KEY"] = "your_groq_api_key_here"  # Replace with your actual key
+ os.environ["GROQ_API_KEY"] = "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"  # Replace with your actual key
 
 #  LLM (latest working model)
 llm = ChatGroq(model="llama-3.1-8b-instant")
